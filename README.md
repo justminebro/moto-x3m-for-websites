@@ -1,6 +1,6 @@
 # moto-x3m-for-websites
 GATEKEEP THIS AT ALL COSTS 
-I don't want it taken down bro
+I don't want it taken down and that might happen if it gets too popular and then gets DMCA'd by GitHub or the company of this game
 
 Tutorial:
 
